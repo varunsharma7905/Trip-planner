@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" width="1536" height="1024">
+  <defs>
+    <linearGradient id="st" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cdbf9d"/><stop offset=".5" stop-color="#eadfc2"/><stop offset="1" stop-color="#b9a97f"/></linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16394a"/><stop offset="1" stop-color="#0d2530"/></linearGradient>
+    <pattern id="h3" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><line x1="0" y1="0" x2="0" y2="12" stroke="#0e1d25" stroke-opacity=".25" stroke-width="3"/></pattern>
+  </defs>
+  <!-- sky is transparent so the moon layer shows through behind the tower -->
+  <path d="M0 620c120-60 220-90 330-60s190 30 280-20 110-50 160-50v534H0z" fill="url(#hill)"/>
+  <path d="M1536 640c-120-50-220-70-330-40s-190 30-280-10-110-40-160-40v474h770z" fill="url(#hill)"/>
+  <!-- palms on the hills -->
+  <g fill="#0c2029" stroke="#0c2029" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 700c0-60 6-110 24-170" fill="none" stroke-width="14"/>
+    <path d="M224 530c-40-40-90-50-134-30 50 2 90 14 128 38z M224 530c20-50 60-80 114-86-30 26-54 52-70 92z M224 530c-26-50-24-96 6-130-6 40 2 80 14 132z"/>
+    <path d="M1330 700c0-60-6-110-24-170" fill="none" stroke-width="14"/>
+    <path d="M1306 530c40-40 90-50 134-30-50 2-90 14-128 38z M1306 530c-20-50-60-80-114-86 30 26 54 52 70 92z M1306 530c26-50 24-96-6-130 6 40-2 80-14 132z"/>
+  </g>
+  <!-- tower -->
+  <path d="M678 660L704 236h122l26 424z" fill="url(#st)" stroke="#0e1d25" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M678 660L704 236h122l26 424z" fill="url(#h3)"/>
+  <path d="M690 236h150l-14-34H704z" fill="#0e1d25"/>
+  <path d="M745 202l20-52 20 52z" fill="#0e1d25"/>
+  <rect x="736" y="244" width="58" height="26" rx="4" fill="#0e1d25" fill-opacity=".85"/>
+  <rect x="732" y="560" width="66" height="100" rx="33" ry="33" fill="#0e1d25"/>
+  <!-- the disc -->
+  <circle cx="765.3" cy="440.8" r="66" fill="#0e1d25"/>
+  <circle cx="765.3" cy="440.8" r="56" fill="#e5593a"/>
+  <!-- platform + stairs -->
+  <path d="M600 660h330l30 34H570z" fill="#eadfc2" stroke="#0e1d25" stroke-width="6" stroke-linejoin="round"/>
+  <g stroke="#0e1d25" stroke-width="6" stroke-linejoin="round">
+    <path d="M570 694h390l30 40H540z" fill="#d6c8a4"/>
+    <path d="M540 734h450l36 46H504z" fill="#eadfc2"/>
+    <path d="M504 780h522l42 54H462z" fill="#d6c8a4"/>
+    <path d="M462 834h606l50 62H412z" fill="#eadfc2"/>
+    <path d="M412 896h706l58 74H354z" fill="#d6c8a4"/>
+    <path d="M354 970h822l66 54H288z" fill="#eadfc2"/>
+  </g>
+  <!-- two climbers -->
+  <g fill="#0a141a" stroke="#0a141a" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="738" cy="750" r="9"/><path d="M727 762c6-4 18-4 24 0l4 40h-32z"/><path d="M734 800l-4 24M748 800l6 24" fill="none" stroke-width="7"/>
+    <circle cx="786" cy="746" r="9"/><path d="M775 758c6-4 18-4 24 0l5 44h-34z"/><path d="M782 802l-4 24M796 802l6 24" fill="none" stroke-width="7"/>
+  </g>
+</svg>
