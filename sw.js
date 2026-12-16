@@ -1,5 +1,5 @@
 // Minimal offline support: remember the app shell and images, always try the network first.
-const CACHE = 'goa-trip-v2'
+const CACHE = 'goa-trip-v3'
 
 self.addEventListener('install', (e) => {
   self.skipWaiting()
